@@ -14,7 +14,7 @@
 ![SentinelWorkbook](https://github.com/user-attachments/assets/5841f4ea-402b-4803-9ba2-4c39591f4c17)
 ![SentinelWorkbook2](https://github.com/user-attachments/assets/7260f103-84ca-437a-922e-7b0f9883f5d9)
 ![SentinelWorkbook3](https://github.com/user-attachments/assets/0205d829-399a-4f75-b908-bc2559bd62c4)
-![SentinelWorkbook4](https://github.com/user-attachments/assets/a803efb0-5fc7-4880-ba8f-0228aa228d11)
+![SentinelWorkbook4](https://github.com/user-attachments/assets/48cc26df-4fbf-4ff3-b2f8-68aa76c7e2b0)
 ![SentinelLogRule](https://github.com/user-attachments/assets/3b44de6f-bb48-46c2-9944-a676b255bb8e)
 ![SentinelLogRule2](https://github.com/user-attachments/assets/b93c381f-afd8-41c4-ba9f-59adc9464285)
 ![SentinelLogRule3](https://github.com/user-attachments/assets/a2bbc0a1-ab18-4e21-a3be-19324597b327)
